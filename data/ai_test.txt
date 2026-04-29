@@ -1,0 +1,23 @@
+A contention-based MAC protocol allows multiple devices to compete for access to the wireless medium.
+
+Need for Contention-Based MAC
+
+Shared Medium
+
+Wireless networks use a common communication channel, so devices must coordinate access.
+
+Dynamic Network Environment
+
+Devices may join or leave the network frequently, making fixed scheduling inefficient.
+
+Flexibility
+
+Contention-based methods like CSMA/CA allow flexible and efficient medium access.
+
+Cost and Simplicity
+
+They are simpler and cheaper to implement compared to centralized scheduling methods.
+
+Efficient for Bursty Traffic
+
+Works well when devices transmit data intermittently rather than continuously.
